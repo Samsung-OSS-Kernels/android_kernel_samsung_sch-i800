@@ -1,0 +1,31 @@
+< Platform >
+
+How to build:
+
+* NOTICE * 
+Galaxy Tab is launched in many countries, including Europe and North Amarica.
+S/W is almost the same but there are some differences between the European version(GT-P1000) and the US Verizon version(SCH-I800).
+The open source codes to be open here are only the differences.
+ 
+1. Get Android open source code:
+    : version info - Android froyo 2.2 (android-cts-2.2_r2)
+    ( Download site : http://source.android.com )
+
+2. Get GT-P1000 open source code
+    : GT-P1000_OpenSource.zip
+     ( Download site : http://opensource.samsung.com )
+
+    Unzip it, then you will see the file GT-P1000_Platform.tar.bz2 which includes the platform source code.
+
+3. Overwrite GT-P1000 Platform OpenSource to the Android open source.
+
+4. Unzip SCH-I800_Platform_EC02.tar that comes from the US Verizon version.
+    (  You can find SCH-I800_Platform_EC02.tar in the same directory with this README.txt . )
+
+5. Overwrite SCH-I800 Platform OpenSource to the Android + GT-P1000(European) Platform open source code.
+
+6. Do "make"
+
+
+<Kernel>
+Refer another "README.txt" in the tar file(SCH-I800_Kernel_EC02.tar) to build the kernel source code.
